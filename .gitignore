@@ -1,0 +1,59 @@
+## ==========================================
+## .NET / Visual Studio Build Artifacts
+## ==========================================
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.log
+*.err.log
+TestResults/
+.vs/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
+
+## ==========================================
+## Database & Local Storage
+## ==========================================
+*.db
+*.db-shm
+*.db-wal
+*.mdf
+*.ldf
+
+## ==========================================
+## Secrets & Local Environment Configs
+## ==========================================
+# Never commit production settings or credentials
+appsettings.Production.json
+appsettings.Local.json
+appsettings.*.local.json
+*.local.json
+.env
+.env.*
+secrets.json
+
+## ==========================================
+## Documentation, Diagrams & Raw Assets
+## (Exclude internal notes, keep only project code)
+## ==========================================
+MODULE_*.md
+PART_*.md
+API_DOCUMENTATION.md
+STUDY_GUIDE.md
+PROJECT_SYLLABUS.md
+INTERVIEW_*.md
+CASE_STUDY*.md
+*.pdf
+*.puml
+*.png
+*.jpg
+*.jpeg
+*.svg
+TheInterview_Postman_Collection.json
+fix-namespaces.ps1

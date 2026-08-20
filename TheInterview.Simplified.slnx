@@ -1,0 +1,23 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ApiGateway/ApiGateway.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/" />
+  <Folder Name="/src/Services/Assessment/">
+    <Project Path="src/Services/Assessment/Assessment.API/Assessment.API.csproj" />
+    <Project Path="src/Services/Assessment/Assessment.Application/Assessment.Application.csproj" />
+    <Project Path="src/Services/Assessment/Assessment.Domain/Assessment.Domain.csproj" />
+    <Project Path="src/Services/Assessment/Assessment.Infrastructure/Assessment.Infrastructure.csproj" />
+    <Project Path="src/Services/Assessment/Assessment.Tests/Assessment.Tests.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Identity/">
+    <Project Path="src/Services/Identity/Identity.API/Identity.API.csproj" />
+    <Project Path="src/Services/Identity/Identity.Application/Identity.Application.csproj" />
+    <Project Path="src/Services/Identity/Identity.Domain/Identity.Domain.csproj" />
+    <Project Path="src/Services/Identity/Identity.Infrastructure/Identity.Infrastructure.csproj" />
+    <Project Path="src/Services/Identity/Identity.Tests/Identity.Tests.csproj" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="src/Shared/Common/Common.csproj" />
+  </Folder>
+</Solution>
