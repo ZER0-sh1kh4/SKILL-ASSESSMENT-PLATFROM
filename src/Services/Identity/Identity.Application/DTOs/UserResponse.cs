@@ -9,5 +9,5 @@ public class UserResponse
     public string Username { get; set; } = string.Empty;
     public string Email { get; set; } = string.Empty;
     public UserRole Role { get; set; }
-    public string Token { get; set; } = string.Empty;  //correct this
+    public string Token { get; set; } = string.Empty;  
 }

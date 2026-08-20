@@ -42,6 +42,7 @@ secrets.json
 ## Documentation, Diagrams & Raw Assets
 ## (Exclude internal notes, keep only project code)
 ## ==========================================
+README.md
 MODULE_*.md
 PART_*.md
 API_DOCUMENTATION.md

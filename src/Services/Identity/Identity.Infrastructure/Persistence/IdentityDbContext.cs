@@ -11,6 +11,7 @@ public class IdentityDbContext : DbContext
 
     public DbSet<User> Users => Set<User>();
 
+    //fluent api configuration for the User entity
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);
